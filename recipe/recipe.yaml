@@ -1,5 +1,5 @@
 context:
-  version: "1.0.1"
+  version: ${{ env.get("PKG_VERSION", default="0.0.0") }}
 
 package:
   name: q-kx-unit-test
@@ -21,3 +21,10 @@ build:
 tests:
   - script:
     - test -f ${PREFIX}/lib/q/mod/kx/test.q
+
+about:
+  homepage: https://github.com/KxSystems/unit-test
+  repository: https://github.com/KxSystems/unit-test
+  license: Apache-2.0
+  summary: Unit testing module for KDB-X.
+  description: Unit testing module for KDB-X, installed as the kx.test module.

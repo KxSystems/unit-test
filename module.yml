@@ -1,0 +1,24 @@
+name: q-kx-unit-test
+description: >-
+  Unit testing module for KDB-X.
+homepage: https://github.com/KxSystems/unit-test
+namespace: kx.test
+
+source:
+  repo: https://github.com/KxSystems/unit-test
+  version: 1.0.0
+  path: .
+
+license: Apache-2.0
+
+maintainers:
+  - github: KxSystems
+
+platforms:
+  - linux
+  - linux-arm
+  - mac
+  - mac-arm
+
+compatibility:
+  kdbx: ">=5.0.0"
