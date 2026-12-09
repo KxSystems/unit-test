@@ -1,7 +1,7 @@
 name: q-kx-unit-test
 description: >-
   Unit testing module for KDB-X.
-homepage: https://github.com/KxSystems/unit-test
+homepage: https://code.kx.com/kdb-x/modules/unit-test/overview.html
 namespace: kx.test
 
 source:
